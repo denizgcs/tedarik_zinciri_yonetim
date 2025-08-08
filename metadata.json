@@ -1,0 +1,6 @@
+{
+  "name": "Tedarik Zinciri Yönetim Portalı",
+  "description": "Adminler, tedarikçiler ve müşteriler için tam özellikli bir tedarik zinciri yönetimi web uygulaması. Gemini API destekli raporlama içerir.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
